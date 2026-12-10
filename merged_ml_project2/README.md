@@ -17,6 +17,7 @@ merged_ml_project2/
 │   ├── 01_eda_preprocessing_modeling.ipynb      # Complete EDA, modeling, evaluation report (California Housing)
 │   └── 02_enhanced_ames_modeling.ipynb          # Enhanced analysis on Ames Housing: 15-model comparison, temporal split, spatial/temporal CV, SHAP, quantile prediction intervals, artifact export
 │                                                # Appendix A: post-hoc improvements (corrected model selection, tuned GradientBoosting, blend, conformal intervals, train+val refit, error analysis)
+│                                                # Appendix B: results review, tail recalibration, conformal band trade-off, corrected artifact export
 ├── streamlit_app/
 │   └── app.py                      # Interactive Streamlit application
 ├── models/                         # Trained model artifacts (generated after running notebook)
