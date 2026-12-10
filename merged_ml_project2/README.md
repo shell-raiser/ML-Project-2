@@ -15,7 +15,7 @@ merged_ml_project2/
 │   └── ames_housing_v2.csv         # Secondary: California Housing (20,640 block groups)
 ├── notebooks/
 │   ├── 01_eda_preprocessing_modeling.ipynb      # Complete EDA, modeling, evaluation report (California Housing)
-│   └── 02_enhanced_ames_modeling.ipynb          # Main report (Ames Housing): 15-model comparison, temporal split, SHAP, permutation importance, spatial/temporal CV, intervals, artifact export
+│   └── 02_enhanced_ames_modeling.ipynb          # Main report (Ames Housing): Summary of findings, 15-model comparison, temporal split, SHAP, permutation importance, spatial/temporal CV, intervals, artifact export
 │                                                # Sections 16-18: refinement (corrected selection, tuned GradientBoosting, blend test, conformal intervals, train+val refit, tail calibration, corrected artifacts)
 │                                                # Section 19: final conclusion
 ├── streamlit_app/
